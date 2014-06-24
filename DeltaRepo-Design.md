@@ -121,8 +121,8 @@ Example of extra repodata files:
 
 ### For this "unsupported" files the algorithm is used:
 
-* If a file in the new repo is the same as the one in the old repo, just make a note to the ``deltametadata.xml`` that the old file should be used during delta application and don't include the file in to the deltarepo.
-* If a file in the new repo is different than the one in the old repo. Include copy of the new file to the deltarepo. (If file is not compressed, compress it first to save some space).
+* If a file in the new repo is the same as the one in the old repo, just make a note to the ``deltametadata.xml`` that the old file should be reused during delta application and the file is not included the deltarepo.
+* If a file in the new repo is different than the one in the old repo. Include copy of the new file to the deltarepo. (If the file is not compressed then do the compression to save some space).
 
 ## Integration to the current repodata
 
@@ -209,11 +209,11 @@ We need to store contenthash.
 
 ``./deltarepo repo1 repo2``
 
-* Create dir which has a contenthash as name and contain repository delta information.
+* Create dir which has a contenthash as a name and contains repository delta information.
 
 ``./deltarepo --apply repo1 delta``
 
-* Applies delta to the repository
+* Applies delta on the repository
 
 ### Options:
 
