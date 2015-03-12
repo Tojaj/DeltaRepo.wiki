@@ -168,7 +168,7 @@ Tree structure:
         <location href="deltarepos/deltarepo-1387087418-iUpWS4" />
         <revision src="1387077214" dst="1387087288" />
         <size total="15432" />
-        <contenthash type="sha256" type="sha256" src="ei7as764ly" dst="043fds4red" />
+        <contenthash type="sha256" src="ei7as764ly" dst="043fds4red" />
         <timestamp src="1387075214" dst="1387086288" />
         <repomd>
           <timestamp>1387087412</timestamp>
