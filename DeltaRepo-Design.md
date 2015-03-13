@@ -170,6 +170,10 @@ Tree structure:
         <size total="15432" />
         <contenthash type="sha256" src="ei7as764ly" dst="043fds4red" />
         <timestamp src="1387075214" dst="1387086288" />
+        <data size="15892" type="deltametadata"/>
+        <data size="2829865" type="filelists"/>
+        <data size="323506" type="other"/>
+        <data size="520736" type="primary"/>
         <repomd>
           <timestamp>1387087412</timestamp>
           <size>4314</size>
@@ -182,6 +186,10 @@ Tree structure:
         <revision src="1387077745" dst="1387087288" />
         <contenthash type="sha256" src="0w78as1r9r" dst="043fds4red" />
         <timestamp src="1387075417" dst="1387086288" />
+        <data size="16001" type="deltametadata"/>
+        <data size="2831887" type="filelists"/>
+        <data size="325532" type="other"/>
+        <data size="520943" type="primary"/>
         <repomd>
           <timestamp>1387087340</timestamp>
           <size>4275</size>
